@@ -132,7 +132,7 @@ const PERSONAL_INFO: PersonalInfo = {
   fullName: "Jeff Gbanziali",
   title: "Étudiant — Mastère Data Engineering & IA",
   tagline:
-    "Étudiant à l'EFREI Paris, je monte en compétences sur la data et le développement : projets de cours (Kafka, ML, Big Data), apps perso (Flajoo, StyleMate) et stages. Je recherche une alternance Data Engineer / Data Scientist pour septembre 2026.",
+    "Ingénieur en formation. Fasciné par comment transformer des données en intelligence, et comment les applications peuvent créer de l'impact. Je explore : architecture data, machine learning, IA générative. En quête de projets qui ont du sens.",
   email: "gbazialij@gmail.com",
   phone: "07 59 49 86 85",
   location: "Longjumeau (91160), FR",
