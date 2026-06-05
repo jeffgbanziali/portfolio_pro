@@ -805,26 +805,24 @@ function AboutCredentials() {
                 étudiant en Mastère Data Engineering &amp; IA
               </strong>{" "}
               à l&apos;EFREI Paris. Mes cours m&apos;ont fait toucher au data
-              engineering, à la data science et au développement web &amp;
+              engineering, à la data science, la data visualisation, la gestion d'une base de données, l et au développement web &amp;
               mobile — j&apos;approfondis surtout en faisant des projets.
             </p>
             <p className="mt-4 text-base leading-relaxed text-slate-400">
-              J&apos;ai déjà fait des{" "}
+              J&apos;ai eu à faire des{" "}
               <strong className="text-slate-200">stages</strong> chez FIDJI
-              Paris (app e-commerce React Native) et Les Shibas (site
-              WordPress / WooCommerce). À côté des TP, je travaille sur{" "}
+              Paris  et Les Shibas. À côté des TP d'applications des mes cours et des projets académiques, je travaille sur{" "}
               <strong className="text-slate-200">Flajoo</strong> et{" "}
               <strong className="text-slate-200">StyleMate</strong>, deux apps
-              perso pour progresser sur le mobile, le temps réel et l&apos;IA.
+              perso pour progresser sur la data engineering, le mobile, le temps réel et l&apos;IA.
             </p>
             <p className="mt-4 text-base leading-relaxed text-slate-400">
               Mon objectif maintenant : une{" "}
               <strong className="text-slate-200">
-                alternance Data Engineer / Data Scientist
+                opportunité dans une boîte renommée 
               </strong>{" "}
-              à partir de septembre 2026 (rythme 2 semaines en entreprise / 1
-              semaine à l&apos;école), pour continuer à apprendre en conditions
-              réelles.
+              à partir de septembre 2026, pour continuer à apprendre en conditions
+              réelles et construire mon projet professionel.
             </p>
             <p className="mt-4 text-sm text-slate-500">
               Ci-dessous :{" "}
